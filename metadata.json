@@ -1,0 +1,5 @@
+{
+  "name": "CineAI",
+  "description": "An AI-powered movie discovery and recommendation app featuring a modern UI with Framer Motion animations.",
+  "requestFramePermissions": []
+}
